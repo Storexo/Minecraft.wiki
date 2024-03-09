@@ -1,0 +1,1 @@
+Custom mobs are not unique in nature, however enhance the experience by creating a chance to spawn a boss.
