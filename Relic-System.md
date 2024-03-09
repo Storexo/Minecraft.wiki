@@ -1,0 +1,1 @@
+The new gameplay feature of the server is the presence of Relics. Relics are dropped from various sources. Once clicked, the user learns the power of that relic and will show in the "recipe book". Relics grants bonuses, like Lifesteal or the ability to find diamonds by mining stone.
